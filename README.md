@@ -1,8 +1,10 @@
 # CodePartner
 
-**Windows için Türkçe arayüzlü yapay zekâ kodlama ajanı.**
+**Windows için Türkçe yapay zekâ kodlama asistanı. Ne istediğinizi yazın; kodu sizin yerinize yazsın, çalıştırsın ve hataları düzeltsin.**
 
-CodePartner, bilgisayarınızda çalışan bir masaüstü uygulamasıdır. Bir proje klasörü seçersiniz ve ne istediğinizi sohbete yazarsınız; ajan kodu okur, dosya oluşturur ve düzenler, terminalde komut çalıştırır, testleri koşturur ve yaptığı her değişikliği size gösterir. Yerel modellerle (internetsiz ve ücretsiz), Claude ile ya da bulut modelleriyle çalışabilir.
+CodePartner, yazılım projelerinizde sizinle birlikte çalışan bir yapay zekâ ajanıdır. Proje klasörünüzü açar, isteğinizi sohbete Türkçe yazarsınız: "giriş sayfasına şifremi unuttum ekle", "bu hatayı düzelt", "bu fonksiyonun testlerini yaz" gibi. Ajan projenizi inceler, gereken dosyaları yazar ve düzenler, komutları çalıştırıp sonucu kontrol eder; hata çıkarsa kendisi düzeltir. Yaptığı her değişikliği size gösterir, istemediğinizi tek tıkla geri alabilirsiniz.
+
+Kod bilmeden bir web sitesi ya da küçük bir uygulama yaptırmak için de, geliştirici olarak tekrar eden işleri devretmek için de kullanılabilir. Bilgisayarınızda çalışan ücretsiz yerel modellerle (internetsiz), Claude aboneliğinizle ya da bulut modelleriyle çalışır.
 
 **[⬇ Son sürümü indir](../../releases/latest)**
 
